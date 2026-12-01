@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        [meinattribut="3bkif"] {
+            color: red;
+        }
+
+        [anderesattribut$="kif"] {
+            color: orange;
+        }
+
+        .class1 {
+            color: lightgreen;
+            border: 1px solid lightgreen;
+            margin: 20px;
+            padding: 20px;
+
+        }
+
+        .class2 {
+            border: inherit;
+        }
+    </style>
+</head>
+
+<body>
+    <div meinattribut="3bkif">Div 1</div>
+    <div meinattribut="3akif">Div 2</div>
+    <div anderesattribut="3akif">Div 3</div>
+    <div anderesattribut="3bkif">Div 4</div>
+    <div anderesattribut="3baif">Div 5</div>
+
+    <div class="class1">
+        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptatibus
+        adipisci alias officia voluptatum delectus nostrum esse, dicta nam,
+        soluta quisquam sint sequi optio nesciunt magni similique harum laborum
+        deserunt atque!
+        <div class="class2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed,
+            doloremque quidem similique qui alias cupiditate praesentium commodi
+            eveniet placeat deserunt adipisci accusamus culpa quia voluptatem
+            officiis, libero in voluptatibus minus.</div>
+    </div>
+
+</body>
+
+</html>
