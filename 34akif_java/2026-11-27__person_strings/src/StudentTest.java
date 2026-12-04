@@ -83,6 +83,38 @@ class StudentTest {
     }
 
     @org.junit.jupiter.api.Test
-    void initialen2() {
+    void initialen2EinzelNachName() {
+        Student s = new Student("Norbert", "Mustermann", 'm', 1990);
+        assertEquals("N. M.", s.initialen2());
+    }
+
+    @org.junit.jupiter.api.Test
+    void initialen2Bindestrich() {
+        Student s = new Student("Norbert", "Mustermann-Dietrich", 'm', 1990);
+        assertEquals("N. M.-D.", s.initialen2());
+    }
+
+    @org.junit.jupiter.api.Test
+    void initialen2Abstand() {
+        Student s = new Student("Norbert", "Mustermann Dietrich", 'm', 1990);
+        assertEquals("N. M. D.", s.initialen2());
+    }
+
+    @org.junit.jupiter.api.Test
+    void initialen2AbstandUndBindestrich() {
+        Student s = new Student("Norbert", "Mustermann Dietrich-Fischer", 'm', 1990);
+        assertEquals("N. M. D.", s.initialen2());
+    }
+
+    @org.junit.jupiter.api.Test
+    void initialen2BindestrichUndAbstand() {
+        Student s = new Student("Norbert", "Mustermann-Dietrich Fischer", 'm', 1990);
+        assertEquals("N. M.-D.", s.initialen2());
+    }
+
+    @org.junit.jupiter.api.Test
+    void initialen2BindestrichAmEnde() {
+        Student s = new Student("Norbert", "Mustermann-", 'm', 1990);
+        assertEquals("N. M.", s.initialen2());
     }
 }

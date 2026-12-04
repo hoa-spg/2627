@@ -195,7 +195,39 @@ public class Student {
     // Zusatz: Anna Al-Hassan -> "A. A.-H.", Eva van Dyk -> "E. V. D."
     // keinen Code doppelt schreiben: zuerst initialen() aufrufen
     public String initialen2() {
-        return ""; // TODO
+        if (!istDoppelname()) {
+            return initialen();
+        } else {
+            String initialen = initialen();
+//            int idx1 = nachname.indexOf(' ');
+//            int idx2 = nachname.indexOf('-');
+//
+//            int idx = -1;
+//            if (idx1 != -1) {
+//                idx = idx1;
+//            }
+//            if (idx2 != -1) {
+//                if (idx2 < idx1 || idx1 == -1) {
+//                    idx = idx2;
+//                }
+//            }
+
+            int idx = nachname.indexOf(' ');
+            if ((nachname.indexOf('-') != -1 && nachname.indexOf('-') < idx) || idx == -1) {
+                idx = nachname.indexOf('-');
+            }
+
+            // idx muss != -1 sein, da es ja ein Doppelname ist
+            char verbindungsZeichen = nachname.charAt(idx);
+            if (idx + 1 < nachname.length()) {
+                char anfangsBuchstabeZweiterNachname = nachname.charAt(idx + 1); // !?
+                return initialen + verbindungsZeichen + anfangsBuchstabeZweiterNachname + ".";
+            } else {
+                System.out.println("Warnung: Trennzeichen an letzter Stelle!");
+                return initialen;
+            }
+
+        }
     }
 
     public String toString() {
