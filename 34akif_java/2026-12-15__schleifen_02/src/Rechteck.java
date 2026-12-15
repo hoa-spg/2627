@@ -1,0 +1,59 @@
+public class Rechteck {
+
+    private int laenge;
+    private int breite;
+
+    public Rechteck() {
+        setLaenge(20);
+        setBreite(7);
+    }
+
+    public Rechteck(int laenge, int breite) {
+        setLaenge(laenge);
+        setBreite(breite);
+    }
+
+    public int getLaenge() {
+        return laenge;
+    }
+
+    public void setLaenge(int laenge) {
+        if (laenge > 0) {
+            this.laenge = laenge;
+        } else {
+            System.out.println("Fehler: ungueltige Länge " + laenge);
+        }
+    }
+
+    public int getBreite() {
+        return breite;
+    }
+
+    public void setBreite(int breite) {
+        if (breite > 0) {
+            this.breite = breite;
+        } else {
+            System.out.println("Fehler: ungueltige Breite");
+        }
+    }
+
+    /*
+        Gibt Rechteck "graphisch" auf Konsole aus
+
+        Z.B.:
+         ####################
+         ####################
+         ####################
+         ####################
+         ####################
+         ####################
+         ####################
+
+         => 2 verschachtelte Schleifen
+     */
+    public void print() {
+        // TODO
+    }
+
+
+}
