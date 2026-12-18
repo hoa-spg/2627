@@ -52,7 +52,14 @@ public class Rechteck {
          => 2 verschachtelte Schleifen
      */
     public void print() {
-        // TODO
+        // Zeilen ... breite
+        // Spalten ... laenge
+        for (int z=0; z<breite; z++) {
+            for (int s=0; s<laenge; s++) {
+                System.out.print("#");
+            }
+            System.out.println();
+        }
     }
 
 
