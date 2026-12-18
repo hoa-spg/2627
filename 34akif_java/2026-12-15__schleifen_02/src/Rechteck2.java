@@ -48,15 +48,17 @@ public class Rechteck2 {
          #                  #
          #                  #
          ####################
-
-         => 2 verschachtelte Schleifen
      */
     public void print() {
         // Zeilen ... breite
         // Spalten ... laenge
         for (int z=0; z<breite; z++) {
             for (int s=0; s<laenge; s++) {
-                System.out.print("#");
+                if (z==0 || s==0 || s==laenge-1 || z==breite-1) {
+                    System.out.print("#");
+                } else {
+                    System.out.print(" ");
+                }
             }
             System.out.println();
         }
